@@ -22,7 +22,7 @@ Once the model is trained, we evaluate its performance on the testing dataset. W
 
 ## Usage 💪🏻
 To run the project locally, follow these steps:
-1. Clone this repository: `git clone https://github.com/034adarsh/Stock-Price-Prediction-Using-LSTM`
+1. Clone this repository: `git clone https://github.com/RahulNair15/Stock-Prediction-Using-LSTM-.git`
 2. No need to download any dataset, this project uses Yahoo finance library to directly fetch data, just write the correct company code.
 3. Run the `training code` script in the notebook to train the LSTM model.
 4. Run the `predict code` script in the notebook to make predictions on new data.
@@ -38,7 +38,7 @@ I welcome contributions to enhance the project and make it even more effective. 
 
 ## Contact 📩
 For any questions or inquiries, feel free to reach out to us:
-- **Email:** adarsh36jnp@gmail.com
+- **Email:**rahuulsatheesannair@gmail.com
 - **LinkedIn:** [Rahul Nair](https://www.linkedin.com/in/rahul-nair15/)
 
 Let's make accurate stock market predictions together!
