@@ -38,7 +38,7 @@ I welcome contributions to enhance the project and make it even more effective. 
 
 ## Contact 📩
 For any questions or inquiries, feel free to reach out to us:
-- **Email:**rahuulsatheesannair@gmail.com
+- **Email:** rahuulsatheesannair@gmail.com
 - **LinkedIn:** [Rahul Nair](https://www.linkedin.com/in/rahul-nair15/)
 
 Let's make accurate stock market predictions together!
